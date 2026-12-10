@@ -2,6 +2,8 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f4f4f4;
+    font-size: 16px;
+    line-height: 1.5;
 }
 
 header {
@@ -17,6 +19,10 @@ nav a {
     text-decoration: none;
 }
 
+nav a:hover {
+    text-decoration: underline;
+}
+
 section {
     background: white;
     margin: 20px;
@@ -30,16 +36,29 @@ section {
     padding: 15px;
 }
 
-button {
+button,
+.btn {
+    display: inline-block;
     background: #003366;
     color: white;
     padding: 10px 15px;
     border: none;
+    border-radius: 5px;
+    text-decoration: none;
     cursor: pointer;
 }
 
-button:hover {
+button:hover,
+.btn:hover {
     background: #0055aa;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px;
+    margin-top: 5px;
 }
 
 footer {
@@ -47,4 +66,18 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+#successMessage {
+    color: green;
+    font-weight: bold;
 }
